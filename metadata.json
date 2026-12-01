@@ -1,0 +1,6 @@
+{
+  "name": "Atölye Bütçe & Malzeme Takip Sistemi",
+  "description": "Enes Öztürk için OpenOffice Calc mimarisine dayalı çok sayfalı atölye malzeme maliyeti, stok, KDV/iskonto ve aylık bütçe sapma takip sistemi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
